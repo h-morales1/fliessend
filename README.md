@@ -9,3 +9,4 @@ learning Zig and getting comfortable with Wayland.
 - fuzzy find
 - command composition
 - inline math calculation
+- cross compat later on, Linux first.
